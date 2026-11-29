@@ -14,7 +14,6 @@
 window.CATALOG = window.CATALOG || {};
 window.CATALOG.kitchens = [
   {"id": 153, "name": "Венеция", "type": "Угловая", "producer": "", "colors": ["Белый с серебром"], "sizes": ["300×150"], "desc": "", "photos": 1},
-  {"id": 154, "name": "Венеция", "type": "Прямая", "producer": "Arida (Ставрополь)", "colors": ["Крем с золотом"], "sizes": ["240"], "desc": "В: 245, Г: 60, Фартук и плинтус в комплекте", "photos": 1},
   {"id": 155, "name": "Венеция", "type": "Угловая", "producer": "Arida (Ставрополь)", "colors": ["Крем с золотом"], "sizes": ["300×150"], "desc": "В: 245, Г: 60", "photos": 1},
   {"id": 156, "name": "Венеция", "type": "Прямая", "producer": "", "colors": ["Крем с золотом"], "sizes": ["510"], "desc": "Столешница — чёрная бронза", "photos": 1},
   {"id": 157, "name": "Венеция", "type": "Угловая", "producer": "Arida (Ставрополь)", "colors": ["Белый"], "sizes": ["240×120"], "desc": "В: 245, Г: 60", "photos": 1},
